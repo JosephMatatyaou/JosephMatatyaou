@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hello, my name is Joseph Matatyaou and I'm a fourth year Junior at UC Davis pursuing a Bachelor of Sciences in Applied Math with a minor in Statistics.
+I'm a fourth-year Applied Mathematics student at UC Davis pursuing a minor in Statistics. My interests include statistical learning, computational mathematics, machine learning, and topological data analysis.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/joseph-matatyoau-92435a336) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jmatatyaousk8@gmail.com)
